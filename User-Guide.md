@@ -31,11 +31,11 @@ Press DOWNLOAD DATA.
 JSS - Get yourself added to the JSS iGunatmac MIS WhatsApp group (if not in the group). Send a message there with your problem.
 
 ### Advanced - Terminology
-Checkpoint - Single compliance question which can be scored between 0-2
-Checklist - A group of checkpoints usually given the same name as a department
-Assessment Tool - The system has different assessment tools setup like District Hospital, Community Health Center etc. Assessment tools consists of multiple checklists.
-Checkpoint Score - The score given by you for a checkpoint.
-Assessment - Assessment consists of all checkpoint scores for a facility for one assessment tool. There could be more than one assessment for a facility.
++ Checkpoint - Single compliance question which can be scored between 0-2
++ Checklist - A group of checkpoints usually given the same name as a department
++ Assessment Tool - The system has different assessment tools setup like District Hospital, Community Health Center etc. Assessment tools consists of multiple checklists.
++ Checkpoint Score - The score given by you for a checkpoint.
++ Assessment - Assessment consists of all checkpoint scores for a facility for one assessment tool. There could be more than one assessment for a facility.
 
 ### Advanced - How are submissions from different devices linked with each other as a single assessment?
 The submissions go to the server database when you submit them. When a user submits an assessment from their device for a facility a new assessment is created, if one doesn't exist already. To determine whether an assessment exists or not two checks are made:
