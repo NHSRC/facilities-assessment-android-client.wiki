@@ -20,7 +20,7 @@ Press DOWNLOAD DATA.
 ### Submitting the assessments
 MIHIR TO WRITE
 
-### Getting new checklists setup on the server or assessments submitted by others
+### Download new checklists setup on the server or assessments submitted by others
 Ensure that you are connected to the network in which the server is running.
 - JSS: You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this.
 Click on the hamburger menu (three horizontal lines on the top left).
@@ -40,4 +40,4 @@ Assessment - Assessment consists of all checkpoint scores for a facility for one
 ### Advanced - How are submissions from different devices linked with each other as a single assessment?
 The submissions go to the server database when you submit them. When a user submits an assessment from their device for a facility a new assessment is created, if one doesn't exist already. To determine whether an assessment exists or not two checks are made:
 1. Facility of submitted assessment
-2. Whether there is an existing assessment for that facility which has been been submitted in last 10 days.
+2. Whether there is an existing assessment for that facility which has been been submitted in last 10 days. (if you submit after 10 days then a new assessment would get created)
