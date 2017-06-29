@@ -26,3 +26,6 @@ Ensure that you are connected to the network in which the server is running.
 Click on the hamburger menu (three horizontal lines on the top left).
 
 Press DOWNLOAD DATA.
+
+### Need Help
+JSS - Get yourself added to the JSS iGunatmac MIS WhatsApp group (if not in the group). Send a message there with your problem.
