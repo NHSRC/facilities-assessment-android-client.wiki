@@ -18,7 +18,7 @@ Click on the hamburger menu (three horizontal lines on the top left), enter the 
 Press DOWNLOAD DATA.
 
 ### Submitting the assessments
-<MIHIR TO WRITE>
+MIHIR TO WRITE
 
 ### Getting new checklists setup on the server or assessments submitted by others
 Ensure that you are connected to the network in which the server is running.
