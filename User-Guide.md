@@ -24,4 +24,5 @@ MIHIR TO WRITE
 Ensure that you are connected to the network in which the server is running.
 - JSS: You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this.
 Click on the hamburger menu (three horizontal lines on the top left).
+
 Press DOWNLOAD DATA.
