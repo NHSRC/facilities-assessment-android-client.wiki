@@ -27,6 +27,12 @@ Click on the hamburger menu (three horizontal lines on the top left).
 
 Press DOWNLOAD DATA.
 
+### Ongoing assessments and Submission of assessments
+In ONGOING tab three types of assessments are shown.
+* OPEN ASSESSMENTS - These are assessments that have been started but have not been completed. You can continue to edit these assessments but not submit them.
+* COMPLETED - These are assessments that have been completed and submitted. You can edit these assessments again if you would like.
+* (TO BE SUBMITTED) SUBMIT - These are assessments that are completed but not submitted. You can edit them or submit them.
+
 ### Need Help
 JSS - Get yourself added to the JSS iGunatmac MIS WhatsApp group (if not in the group). Send a message there with your problem.
 
