@@ -29,9 +29,9 @@ Press DOWNLOAD DATA.
 
 ### Ongoing assessments and Submission of assessments
 In ONGOING tab three types of assessments are shown.
-* OPEN ASSESSMENTS - These are assessments that have been started but have not been completed. You can continue to edit these assessments but not submit them.
+* OPEN ASSESSMENTS - These are assessments that have been started but have not been completed. You can continue to edit these assessments but not submit them. In order to be able to submit them you should check the scores once which would move these assessments to SUBMIT category and then you can submit them.
 * COMPLETED - These are assessments that have been completed and submitted. You can edit these assessments again if you would like.
-* (TO BE SUBMITTED) SUBMIT - These are assessments that are completed but not submitted. You can edit them or submit them.
+* (TO BE SUBMITTED) SUBMIT - These are assessments that are completed but not submitted (they may have been submitted before but have new changes on your device). You can edit them or submit them.
 
 ### Need Help
 JSS - Get yourself added to the JSS iGunatmac MIS WhatsApp group (if not in the group). Send a message there with your problem.
