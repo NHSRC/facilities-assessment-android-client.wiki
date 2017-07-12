@@ -1,3 +1,4 @@
 ## FAQ
 
 * The drop downs filters are showing incorrect values on my machine. This happens most of the times because of the caching. Please just reload/refresh the page on which this is happening and it should take care of it.
+* I accidentally archived the dashboard or I am suddenly not able to see the dashboard, what should I do? Relax! Go to dashboards page. On the top right below your use name find an icon next to + button. Use that to unarchive the dashboard.
