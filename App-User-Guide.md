@@ -13,12 +13,12 @@ Unless instructed otherwise, you should always install the app **without** unins
 Ensure that you are connected to the network in which the server is running.
 - JSS: You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this.
 
-![App Home Screen](nhsrc.github.io/Gunak Home.png)
+![App Home Screen](http://nhsrc.github.io/Gunak%20Home.png)
 
 Click on the hamburger menu (three horizontal lines on the top left), enter the server URL as given below.
 - JSS Server (CG)  [http://192.168.0.155:6001](http://192.168.0.155:6001)
 
-![Gunak Settings](nhsrc.github.io/Gunak Settings.png)
+![Gunak Settings](http://nhsrc.github.io/Gunak%20Home.png)
 
 Press DOWNLOAD DATA.
 
