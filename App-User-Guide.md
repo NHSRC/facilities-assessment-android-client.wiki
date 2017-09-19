@@ -4,6 +4,8 @@ The App interacts with a server to get and submit data. The installer for the ap
 
 This will start the download. You may or may not get an option here to open the downloaded file for installation. If you get the option then start the installation. If you don't get then open File Manager app on your device and find the downloaded app.apk in Download(s) folder.
 
+Install from unknown sources may have to be enabled.
+
 ### Updating the App
 Unless instructed otherwise, you should always install the app **without** uninstalling the previous version.
 
