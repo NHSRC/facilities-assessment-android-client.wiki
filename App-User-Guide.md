@@ -11,16 +11,15 @@ Unless instructed otherwise, you should always install the app **without** unins
 
 ### First-time setup
 Ensure that you are connected to the network in which the server is running.
-- JSS: You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this.
+- JSS: You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this. Click on the hamburger menu (three horizontal lines on the top left), enter the server URL as given below.
 
 ![App Home Screen](http://nhsrc.github.io/Gunak%20Home.png)
 
-Click on the hamburger menu (three horizontal lines on the top left), enter the server URL as given below.
 - JSS Server (CG)  [http://192.168.0.155:6001](http://192.168.0.155:6001)
 
 ![Gunak Settings](http://nhsrc.github.io/Gunak%20Home.png)
 
-Press DOWNLOAD DATA.
+Press DOWNLOAD - FACILITIES, CHECKLISTS and ASSESSMENTS
 
 ### Submitting the assessments
 After selecting an assessment tool (NQAS or Dakshata), go to the Ongoing tab to submit assignments.
