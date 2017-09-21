@@ -17,7 +17,7 @@ Ensure that you are connected to the network in which the server is running.
 
 - JSS Server (CG)  [http://192.168.0.155:6001](http://192.168.0.155:6001)
 
-![Gunak Settings](http://nhsrc.github.io/Gunak%20Home.png)
+![Gunak Settings](http://nhsrc.github.io/Gunak%20Settings.png)
 
 Press DOWNLOAD - FACILITIES, CHECKLISTS and ASSESSMENTS
 
