@@ -9,17 +9,19 @@ Install from unknown sources may have to be enabled.
 ### Updating the App
 Unless instructed otherwise, you should always install the app **without** uninstalling the previous version.
 
-### First-time setup
+### After first-time install (or reinstall)
 Ensure that you are connected to the network in which the server is running.
-- JSS: You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this. Click on the hamburger menu (three horizontal lines on the top left), enter the server URL as given below.
+1. You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this. To check whether you are connected to the Internet - [http://192.168.0.155:6001/api/ping](http://192.168.0.155:6001/api/ping)
 
 ![App Home Screen](http://nhsrc.github.io/Gunak%20Home.png)
 
-- JSS Server (CG)  [http://192.168.0.155:6001](http://192.168.0.155:6001)
+2. Click on the hamburger menu (three horizontal lines on the top left), enter the server URL (if different) - [http://192.168.0.155:6001](http://192.168.0.155:6001)
 
 ![Gunak Settings](http://nhsrc.github.io/Gunak%20Settings.png)
 
-Press DOWNLOAD - FACILITIES, CHECKLISTS and ASSESSMENTS
+3. Press DOWNLOAD - FACILITIES, CHECKLISTS and ASSESSMENTS if you want all the assessments also along with checklist. This will take longer to download though, depending on the number of assessments already in the system. Press DOWNLOAD - FACILITIES and CHECKLISTS (recommended).
+
+4. If the download breaks in between, just press again to restart.
 
 ### Submitting the assessments
 After selecting an assessment tool (NQAS or Dakshata), go to the Ongoing tab to submit assignments.
