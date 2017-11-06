@@ -39,6 +39,9 @@ In ONGOING tab three types of assessments are shown.
 * COMPLETED - These are assessments that have been completed and submitted. You can edit these assessments again if you would like.
 * (TO BE SUBMITTED) SUBMIT - These are assessments that are completed but not submitted (they may have been submitted before but have new changes on your device). You can edit them or submit them.
 
+### There are certain checkpoints that allow for which the assessment can be marked as "Not Applicable" instead of providing a score. This can be done by toggling the "Applicable/Not Applicable" switch at top-right in the checkpoint section.
+![Gunak Settings](http://nhsrc.github.io/Gunak%20Settings.png)
+
 ### Need Help
 JSS - Get yourself added to the JSS iGunatmac MIS WhatsApp group (if not in the group). Send a message there with your problem.
 
