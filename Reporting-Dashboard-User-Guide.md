@@ -2,11 +2,6 @@
 * http://192.168.0.155:3000/
 * Ask your local administrator to provide you with the login details
 
-## Managing the dashboard
-If you are not able find a dashboard which was available earlier, then it is possible that some user accidentally archived the dashboard. You can un-archive the dashboard by following the steps below:
-* Go to dashboards page
-* On the right side, click on this button. It will show all the archived dashboards. Hover over the dashboard and click on this icon.
-
 ## FAQ
 
 * The drop downs filters are showing incorrect values on my machine. This happens most of the times because of the caching. Please just reload/refresh the page on which this is happening and it should take care of it.
