@@ -2,4 +2,7 @@
 ## Restoring a missing dashboard
 If you are unable to find a dashboard which was available earlier, then it is possible that some user accidentally archived the dashboard. You can un-archive the dashboard by following the steps below:
 * Go to dashboards page
-* On the right side, click on ![this](http://nhsrc.github.io/metabase-view-archive-icon.png) button. It will show all the archived dashboards. Hover over the dashboard and click on this icon.
+* On the right side, click on View Archive button. It will show all the archived dashboards.
+* Hover over the dashboard and click on this icon.
+
+![this](http://nhsrc.github.io/metabase-view-archive-icon.png)
