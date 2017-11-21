@@ -15,5 +15,3 @@ This happens most of the times because of the caching. Please just reload/refres
 
 ### Some dashboard items are greyed out, why is that and what can be done.
 The dashboard items are greyed out because the dashboard filter (facility name in most cases) is not applicable to that item. e.g. If the filter is selected then any dashboard item that shows data across facilities will be greyed out and if the filter is unselected (no facility is selected) then all dashboard items that require facility will be greyed out.
-
-* I accidentally archived the dashboard or I am suddenly not able to see the dashboard, what should I do? Relax! Go to dashboards page. On the top right below your use name find an icon next to + button. Use that to unarchive the dashboard.
