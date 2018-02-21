@@ -13,7 +13,7 @@ Unless instructed otherwise, you should always install the app **without** unins
 Ensure that you are connected to the network in which the server is running.
 1. You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this. To check whether you are connected to the Internet - [http://192.168.0.155:6001/api/ping](http://192.168.0.155:6001/api/ping)
 
-![App Home Screen](http://nhsrc.github.io/Gunak%20Home.png)
+![App Home Screen](http://github.com/nhsrc/gunak/blob/master/Gunak%20Home.png)
 
 2. Click on the hamburger menu (three horizontal lines on the top left), enter the server URL (if different) - [http://192.168.0.155:6001](http://192.168.0.155:6001)
 
