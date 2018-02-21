@@ -13,11 +13,11 @@ Unless instructed otherwise, you should always install the app **without** unins
 Ensure that you are connected to the network in which the server is running.
 1. You must be connected to the local wifi to do this step. Even if the Internet is down you should be able to do this. To check whether you are connected to the Internet - [http://192.168.0.155:6001/api/ping](http://192.168.0.155:6001/api/ping)
 
-![App Home Screen](http://github.com/nhsrc/gunak/blob/master/Gunak%20Home.png)
+![App Home Screen](https://github.com/NHSRC/gunak/raw/master/Gunak%20Home.png)
 
 2. Click on the hamburger menu (three horizontal lines on the top left), enter the server URL (if different) - [http://192.168.0.155:6001](http://192.168.0.155:6001)
 
-![Gunak Settings](http://nhsrc.github.io/Gunak%20Settings.png)
+![Gunak Settings](https://github.com/NHSRC/gunak/raw/master/Gunak%20Settings.png)
 
 3. Press DOWNLOAD - FACILITIES, CHECKLISTS and ASSESSMENTS if you want all the assessments also along with checklist. This will take longer to download though, depending on the number of assessments already in the system. Press DOWNLOAD - FACILITIES and CHECKLISTS (recommended).
 
@@ -40,7 +40,7 @@ In ONGOING tab three types of assessments are shown.
 * (TO BE SUBMITTED) SUBMIT - These are assessments that are completed but not submitted (they may have been submitted before but have new changes on your device). You can edit them or submit them.
 
 ### There are certain checkpoints that allow for which the assessment can be marked as "Not Applicable" instead of providing a score. This can be done by toggling the "Applicable/Not Applicable" switch at top-right in the checkpoint section.
-![Applicable Not Applicable](http://nhsrc.github.io/app-applicable-not-applicable-switch.png)
+![Applicable Not Applicable](https://github.com/NHSRC/gunak/raw/master/app-applicable-not-applicable-switch.png)
 
 ### Need Help
 JSS - Get yourself added to the JSS iGunatmac MIS WhatsApp group (if not in the group). Send a message there with your problem.
