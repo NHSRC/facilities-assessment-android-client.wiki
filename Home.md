@@ -8,4 +8,4 @@ Welcome to the facilities-assessment-android-client wiki!
 
 [Server Administration Guide](https://github.com/NHSRC/facilities-assessment-android-client/wiki/Server-Administration-Guide)
 
-[Manually Sharing]
+[Manually Sharing](https://github.com/NHSRC/facilities-assessment-android-client/wiki/Manually-sharing)
